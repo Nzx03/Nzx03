@@ -8,8 +8,6 @@ intelligent systems and understanding how language, data, and machine
 learning intersect. My interests span **Artificial Intelligence, Machine
 Learning, Natural Language Processing, and Data Science**.
 
-I enjoy exploring problems from first principles, experimenting with
-models, and turning ideas into practical implementations.
 
 ------------------------------------------------------------------------
 
